@@ -1,0 +1,448 @@
+
+/* STUDYSPACE - COMPLETE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #F7F4EF;
+    color: #39332D;
+    line-height: 1.6;
+}
+
+header {
+    background: #EAE2D8;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: #604B3D;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #817366;
+    margin-top: 8px;
+}
+
+nav {
+    background: #FFFFFF;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #62564B;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A17B5B;
+}
+
+main {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.welcome {
+    padding: 55px 0 35px;
+}
+
+.small-heading {
+    color: #A18468;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.welcome h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 12px 0;
+    color: #49392E;
+}
+
+.welcome p {
+    color: #82776D;
+}
+
+.container {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 28px;
+    border-radius: 14px;
+    flex: 1 1 220px;
+    box-shadow: 0 5px 20px rgba(70,50,30,0.04);
+    transition: 0.3s;
+    border: 1px solid #EEE8E0;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #776657;
+    font-size: 16px;
+}
+
+.card h2 {
+    color: #604B3D;
+    font-size: 32px;
+    margin: 12px 0 5px;
+}
+
+.card p {
+    color: #A3998E;
+    font-size: 13px;
+}
+
+.section {
+    padding: 40px 0;
+    scroll-margin-top: 75px;
+}
+
+.section h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #49392E;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #95887B;
+    margin-bottom: 25px;
+}
+
+.task-form {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    border: 1px solid #EEE8E0;
+    box-shadow: 0 5px 20px rgba(70,50,30,0.04);
+}
+
+.task-form h3,
+.schedule-heading h3 {
+    color: #604B3D;
+    margin-bottom: 20px;
+}
+
+#taskForm,
+#scheduleForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#taskForm input,
+#taskForm select,
+#scheduleForm input,
+#scheduleForm select,
+.task-filters input,
+.task-filters select,
+.schedule-heading input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #DDD2C5;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #FAF8F5;
+    color: #49392E;
+    outline: none;
+}
+
+#taskForm input:focus,
+#taskForm select:focus,
+#scheduleForm input:focus,
+#scheduleForm select:focus,
+.task-filters input:focus,
+.task-filters select:focus {
+    border-color: #9A7B60;
+}
+
+#scheduleForm label {
+    color: #776657;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: -10px;
+}
+
+#taskForm button,
+#scheduleForm button {
+    padding: 14px;
+    background: #604B3D;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#taskForm button:hover,
+#scheduleForm button:hover {
+    background: #80634E;
+}
+
+.cancel-btn {
+    background: #EAE2D8 !important;
+    color: #604B3D !important;
+}
+
+.hidden {
+    display: none;
+}
+
+.task-filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.task-list,
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task,
+.schedule-item {
+    background: #FFFFFF;
+    padding: 22px 25px;
+    border-radius: 12px;
+    border-left: 4px solid #A88B70;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.03);
+    transition: 0.3s;
+}
+
+.task:hover,
+.schedule-item:hover {
+    transform: translateX(5px);
+}
+
+.task h3,
+.schedule-item h3 {
+    color: #554438;
+    font-size: 16px;
+}
+
+.task p,
+.schedule-item p {
+    color: #95887B;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.task span,
+.schedule-item span {
+    display: inline-block;
+    margin-top: 12px;
+    background: #F0E8DE;
+    color: #84684F;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.task-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.task-actions button,
+.schedule-item button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.complete-btn {
+    background: #E5EDE3;
+    color: #4F684B;
+}
+
+.delete-btn {
+    background: #F4E5E1;
+    color: #945C50;
+}
+
+.edit-btn {
+    background: #EAE2D8;
+    color: #604B3D;
+}
+
+.task.completed {
+    opacity: 0.65;
+    border-left-color: #819477;
+}
+
+.task.completed h3 {
+    text-decoration: line-through;
+}
+
+.schedule-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 30px 0 20px;
+    flex-wrap: wrap;
+}
+
+.schedule-heading h3 {
+    margin: 0;
+}
+
+.schedule-heading input {
+    max-width: 220px;
+}
+
+.schedule-item {
+    border-left-color: #819477;
+}
+
+.schedule-time {
+    font-size: 14px;
+    color: #80634E;
+    font-weight: bold;
+}
+
+.progress-card {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #EEE8E0;
+}
+
+.progress-card h3 {
+    color: #604B3D;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #EAE3DA;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #9A7B60;
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+.progress-card p {
+    color: #95887B;
+    font-size: 13px;
+}
+
+.quote {
+    background: #EAE2D8;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 16px;
+    margin: 45px 0;
+}
+
+.quote h2 {
+    font-family: Georgia, serif;
+    color: #604B3D;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.quote p {
+    color: #827366;
+}
+
+footer {
+    background: #49392E;
+    color: #EAE2D8;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+@media (max-width: 850px) {
+    .task-filters {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    main {
+        width: 90%;
+    }
+
+    .welcome h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .card {
+        flex: 1 1 100%;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .task-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .schedule-heading input {
+        max-width: 100%;
+    }
+}
